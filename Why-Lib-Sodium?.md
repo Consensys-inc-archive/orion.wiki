@@ -1,4 +1,4 @@
-A FAQ for developers looking at the Orion code is,
+A FAQ for developers looking at the Orion code is:
 > Why was lib sodium used for the cryptographic primitives (and not bouncy castle)?
 
 The primary reason it was chosen was to provide compatibility with Constellation.  Constellation uses the primitives provided by lib sodium, in particular the elliptic curve X25519, the XSalsa20 stream cipher, and Poly1305 MAC
